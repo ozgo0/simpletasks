@@ -5,3 +5,11 @@ Spike/.build/
 .swiftpm/
 xcuserdata/
 *.xcodeproj/project.xcworkspace/
+
+# Spec docs (kept local)
+/data-model.md
+/decisions.md
+/glossary.md
+/roadmap.md
+/system-architecture.md
+/ui-design.md
