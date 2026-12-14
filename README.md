@@ -35,14 +35,3 @@ scripts/build-app.sh --install
 ```
 
 Builds `SimpleTasks.app`, replaces `/Applications/SimpleTasks.app`, and opens it. Only one copy runs at a time. For development, `swift run SimpleTasks` and `swift test` still work.
-
-## Docs
-
-| Doc | What's in it |
-|---|---|
-| [glossary.md](glossary.md) | The words we use and what they mean |
-| [system-architecture.md](system-architecture.md) | How the app is put together |
-| [data-model.md](data-model.md) | What is stored, the states, and how cards move between them |
-| [ui-design.md](ui-design.md) | Every screen, state, and interaction |
-| [decisions.md](decisions.md) | Decisions made and why (append-only) |
-| [roadmap.md](roadmap.md) | Build order |
