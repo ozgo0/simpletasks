@@ -1,0 +1,7 @@
+.build/
+build/
+Spike/.build/
+.DS_Store
+.swiftpm/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
