@@ -21,7 +21,7 @@ A tiny macOS task manager that lives in a thin strip at the top center of your s
 
 ## What it deliberately does not do
 
-No accounts, no cloud, no sync, no due dates, no tags, no priorities, no projects, no reminders, no sharing. Your tasks live in one file on this Mac.
+No accounts, no cloud, no sync, no due dates, no tags, no priorities, no projects, no reminders, no sharing. Your tasks live in one file on the Mac.
 
 ## Requirements
 
